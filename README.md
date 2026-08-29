@@ -6,8 +6,23 @@ Welcome to my GitHub profile! I am a **Telecommunications Engineer** with a **Ma
 
 - I'm currently working as an AI Engineer, solving complex problems and developing intelligent solutions.
 - I'm deepening my knowledge in GenAI, Computer Vision, and Optimization Algorithms.
-- My main tech stack includes: **Python, C++, SQL, Streamlit, PyTorch/Scikit-Learn**.
-- How to reach me: [LinkedIn](https://www.linkedin.com/in/adrian-martin-ruiz/)
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/adrian-martin-ruiz/)
+
+## 💻 Tech Stack
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <br>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <br>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</div>
 
 ---
 
