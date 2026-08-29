@@ -4,10 +4,10 @@ Welcome to my GitHub profile! I am a **Telecommunications Engineer** with a **Ma
 
 ## 🚀 About Me
 
-- 🔭 I'm currently working as an AI Engineer, solving complex problems and developing intelligent solutions.
-- 🌱 Deepening my knowledge in GenAI, Computer Vision, and Optimization Algorithms.
-- 💻 My main tech stack includes: **Python, C++, SQL, Streamlit, PyTorch/Scikit-Learn**.
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/adrian-martin-ruiz/)
+- I'm currently working as an AI Engineer, solving complex problems and developing intelligent solutions.
+- I'm deepening my knowledge in GenAI, Computer Vision, and Optimization Algorithms.
+- My main tech stack includes: **Python, C++, SQL, Streamlit, PyTorch/Scikit-Learn**.
+- How to reach me: [LinkedIn](https://www.linkedin.com/in/adrian-martin-ruiz/)
 
 ---
 
