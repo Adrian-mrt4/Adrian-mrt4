@@ -7,7 +7,7 @@ Welcome to my GitHub profile! I am a **Telecommunications Engineer** with a **Ma
 - 🔭 I'm currently working as an AI Engineer, solving complex problems and developing intelligent solutions.
 - 🌱 Deepening my knowledge in GenAI, Computer Vision, and Optimization Algorithms.
 - 💻 My main tech stack includes: **Python, C++, SQL, Streamlit, PyTorch/Scikit-Learn**.
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/adrian-martin-ruiz/) | [Your Email](mailto:your-email@example.com)
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/adrian-martin-ruiz/)
 
 ---
 
@@ -38,10 +38,3 @@ Below are some of my recent personal projects, where I explore various areas of 
   A C++ implementation utilizing the A* algorithm and a custom look-ahead heuristic to optimize task assignment across parallel machines, minimizing the overall makespan.
 
 ---
-
-## 📈 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Adrian-mrt4&show_icons=true&theme=radium" alt="Adrian's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adrian-mrt4&layout=compact&theme=radium" alt="Top Langs" />
-</div>
